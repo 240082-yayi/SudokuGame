@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>es.sanalberto</groupId>
+    <artifactId>SudokuGame</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <properties>
+
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+
+        <maven.compiler.release>21</maven.compiler.release>
+
+        <!-- Versiones (puedes actualizarlas desde search.maven.org) -->
+
+        <javafx.version>21.0.4</javafx.version>
+
+        <javafx.plugin.version>0.0.8</javafx.plugin.version>
+
+        <!-- Clase principal del juego -->
+
+        <main.class>es.sanalberto.SudokuGame</main.class>
+
+    </properties>
+
+    <dependencies>
+
+        <!-- JavaFX: javafx-controls incluye también javafx-base y javafx-graphics,
+
+             que traen Canvas, GraphicsContext y AnimationTimer (lo que necesitas) -->
+
+        <dependency>
+
+            <groupId>org.openjfx</groupId>
+
+            <artifactId>javafx-controls</artifactId>
+
+            <version>${javafx.version}</version>
+
+        </dependency>
+
+        <!-- Opcional: sonido con MediaPlayer -->
+
+        <!--
+
+        <dependency>
+
+            <groupId>org.openjfx</groupId>
+
+            <artifactId>javafx-media</artifactId>
+
+            <version>${javafx.version}</version>
+
+        </dependency>
+
+        -->
+
+    </dependencies>
+
+    <build>
+
+        <plugins>
+
+            <!-- Compilador -->
+
+            <plugin>
+
+                <groupId>org.apache.maven.plugins</groupId>
+
+                <artifactId>maven-compiler-plugin</artifactId>
+
+                <version>3.13.0</version>
+
+            </plugin>
+
+            <!-- Permite ejecutar con: mvn javafx:run
+
+                 (se encarga de poner JavaFX en el module-path automáticamente) -->
+
+            <plugin>
+
+                <groupId>org.openjfx</groupId>
+
+                <artifactId>javafx-maven-plugin</artifactId>
+
+                <version>${javafx.plugin.version}</version>
+
+                <configuration>
+
+                    <mainClass>${main.class}</mainClass>
+
+                </configuration>
+
+            </plugin>
+
+        </plugins>
+
+    </build>
+
+</project>

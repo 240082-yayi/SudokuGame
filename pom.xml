@@ -22,7 +22,7 @@
 
         <!-- Clase principal del juego -->
 
-        <main.class>es.sanalberto.SudokuGame</main.class>
+        <main.class>es.sanalberto.SudokuGame.Main</main.class>
 
     </properties>
 
